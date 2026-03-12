@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Basic Calculator</title>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    background-color:#f2f2f2;
+    text-align:center;
+    margin-top:80px;
+}
+
+.calculator{
+    background:#eeeeee;
+    border:2px solid #999;
+    width:280px;
+    margin:auto;
+    padding:20px;
+    border-radius:12px;
+}
+
+h2{
+    background:#b84a4a;
+    color:white;
+    padding:10px;
+    border-radius:8px;
+}
+
+label{
+    display:block;
+    margin-top:15px;
+    color:#444;
+}
+
+input{
+    width:90%;
+    padding:8px;
+    margin-top:5px;
+    border:1px solid #aaa;
+    border-radius:5px;
+}
+
+button{
+    margin-top:15px;
+    padding:8px 20px;
+    background:#b84a4a;
+    color:white;
+    border:none;
+    border-radius:6px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#9c3d3d;
+}
+
+#result{
+    margin-top:15px;
+    font-weight:bold;
+    color:#333;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="calculator">
+
+<h2>Basic Calculator v2.0</h2>
+
+<label>Enter 1st Number</label>
+<input type="number" id="num1" placeholder="0 to 100">
+
+<label>Enter 2nd Number</label>
+<input type="number" id="num2" placeholder="decimals are allowed">
+
+<button onclick="calculate()">Display</button>
+
+<p id="result"></p>
+
+</div>
+
+<script>
+function calculate(){
+
+let n1 = parseFloat(document.getElementById("num1").value);
+let n2 = parseFloat(document.getElementById("num2").value);
+
+let sum = n1 + n2;
+
+document.getElementById("result").innerHTML =
+"Sum: " + sum;
+
+}
+</script>
+
+</body>
+</html>
